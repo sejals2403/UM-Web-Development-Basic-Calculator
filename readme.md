@@ -18,3 +18,6 @@ In this project, I will create a basic calculator using HTML, CSS, and JS. The m
 2. Click or type numbers/operators.
 3. Press `=` or Enter to calculate.
 4. Use `C` to clear and `DEL` to delete the last input.
+
+## 🧩 Results
+<img width="1921" height="994" alt="image" src="https://github.com/user-attachments/assets/b2c313d1-b738-42ea-aa85-b45cc76cfd6d" />
